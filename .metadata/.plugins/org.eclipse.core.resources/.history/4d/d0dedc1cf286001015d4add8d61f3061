@@ -1,0 +1,5 @@
+package com.ai.activityservice.config;
+
+public class RabbitMQConfig {
+
+}

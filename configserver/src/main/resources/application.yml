@@ -1,0 +1,15 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: config-server
+
+  profiles:
+    active: native   # Use native profile (local file system/classpath instead of Git)
+
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: classpath:/config

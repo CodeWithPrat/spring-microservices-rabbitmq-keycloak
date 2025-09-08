@@ -1,0 +1,5 @@
+package com.ai.aiservice.service;
+
+public class ActivityMessageListener {
+
+}

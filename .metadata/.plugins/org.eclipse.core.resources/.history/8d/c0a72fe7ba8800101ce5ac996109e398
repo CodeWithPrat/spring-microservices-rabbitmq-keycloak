@@ -1,0 +1,5 @@
+package com.ai.gateway.user;
+
+public class UserResponse {
+
+}

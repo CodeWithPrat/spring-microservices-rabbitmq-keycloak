@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;Activity.java&apos; to &apos;aiservice/src/main/java/com.ai.aiservice.model&apos;&#x0D;&#x0A;- Original project: &apos;activityservice&apos;&#x0D;&#x0A;- Destination element: &apos;aiservice/src/main/java/com.ai.aiservice.model&apos;&#x0D;&#x0A;- Original element: &apos;com.ai.activityservice.model.Activity.java&apos;" description="Copy compilation unit" destination="=aiservice/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ai.aiservice.model" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.ai.activityservice.model{Activity.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1756715599098" units="1" version="1.0"/>
+</session>

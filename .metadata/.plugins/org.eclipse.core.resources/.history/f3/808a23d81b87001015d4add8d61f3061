@@ -1,0 +1,5 @@
+package com.ai.aiservice.service;
+
+public class GeminiService {
+	private final webclient webclient;
+}
